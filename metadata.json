@@ -1,0 +1,5 @@
+{
+  "name": "AI Agent Evaluator",
+  "description": "A comprehensive tool for evaluating AI chatbot agents, featuring agent integration, dataset management, and load/quality testing.",
+  "requestFramePermissions": []
+}
